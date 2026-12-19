@@ -1,0 +1,13 @@
+# Generated session data
+.crash-categoriser-state.json
+.crash-categoriser-state.json.tmp
+
+# Python runtime files
+__pycache__/
+*.py[cod]
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
